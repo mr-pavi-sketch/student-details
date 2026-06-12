@@ -3,7 +3,7 @@ int add(struct st **ptr,int n){
 	printf("Enter new Data\n");
 	struct st *temp=(struct st *)malloc(sizeof(struct st));
 	scanf("%s%d",temp->name,&temp->marks);
-	temp->roll=n++;
+	temp->roll=++n;
 	temp->next=0;
 	if(*ptr==0){
 		*ptr=temp;

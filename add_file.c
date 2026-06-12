@@ -2,12 +2,14 @@
 int add_first(struct st **ptr){
         FILE *fs=fopen("stud_record.txt","r");
 	char ch[20];
-        while((fscanf(fs,"%s",ch)!=EOF)){
+	int n,num=0;
+        while((fscanf(fs,"%d",&n)!=EOF)){
         struct st *temp=(struct st *)malloc(sizeof(struct st));
-	strcpy(temp->name,ch);
-	fscanf(fs,"%d",&temp->marks);
+	
+	fscanf(fs,"%s%d",temp->name,&temp->marks);
 					
-        temp->roll=number++;
+        temp->roll=n;
+	num=n;
         if(*ptr==0)
                 *ptr=temp;
        
@@ -16,5 +18,6 @@ int add_first(struct st **ptr){
         temp->next=0;
         Last=temp;
 	}
-	return number;
+	printf("%d",n);
+	return num;
 }

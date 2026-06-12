@@ -6,7 +6,7 @@ void save(struct st *ptr){
 		return;
 	}
 	while(ptr!=0){
-		fprintf(fs,"%s %d\n",ptr->name,ptr->marks);
+		fprintf(fs,"%d %s %d\n",ptr->roll,ptr->name,ptr->marks);
 		ptr=ptr->next;
 	}
 	fclose(fs);

@@ -1,32 +1,42 @@
 #include "header.h"
 int main(){
 	struct st *hptr=0;
-	int op=1;
+	char op;
 	int x;
 	x=add_first(&hptr);
-	while(op){
+	while(1){
 	printf("\t\t___________________________________________\n");
 	printf("\t\t|					  |\n");
 	printf("\t\t|	***STUDENT RECORD MENU***	  |\n");
 	printf("\t\t|_________________________________________|\n");
 	printf("\t\t|					  |\n");
-	printf("\t\t|	     1)add new Record 		  |\n");
-	printf("\t\t|	     2)Delete A Record		  |\n");
-	printf("\t\t|	     3)Show the List		  |\n");
-	printf("\t\t|	     4)Save			  |\n");
-	printf("\t\t|	     5)Exit			  |\n");
-	printf("\t\t|	     6)sort the list		  |\n");
-	printf("\t\t|	     7)Delete All Record	  |\n");
+	printf("\t\t|	  A/a : add new Record 		  |\n");
+	printf("\t\t|	  D/d : Delete A Record		  |\n");
+	printf("\t\t|	  S/s : Show the List		  |\n");
+	printf("\t\t|	  V/v : Save			  |\n");
+	printf("\t\t|	  E/e : Exit			  |\n");
+	printf("\t\t|	  T/t : sort the list		  |\n");
+	printf("\t\t|	  L/l : Delete All Record   	  |\n");
+	printf("\t\t|	  R/r : Reversr the list   	  |\n");
 	printf("\t\t|_________________________________________|\n");
-	scanf("%d",&op);
+	scanf(" %c",&op);
 	switch (op){
-		case 1: x=add(&hptr,x);break;
-		case 2: del(&hptr);break;
-		case 3: show(hptr);break;
-		case 4: save(hptr);break;
-		case 5: Exit(hptr);return 0;
-		case 6: sort(&hptr);break;
-		case 7: del_all(&hptr);break;
+		case 'A':
+		case 'a': x=add(&hptr,x);break;
+		case 'D':
+		case 'd': del(&hptr);break;
+		case 'S':
+		case 's': show(hptr);break;
+		case 'V':
+		case 'v': save(hptr);break;
+		case 'E':
+		case 'e': Exit(hptr);return 0;
+		case 'T':
+		case 't': sort(hptr);break;
+		case 'L':
+		case 'l': del_all(&hptr);break;
+		case 'R':
+		case 'r':rev(hptr);
 	}
 	}
 }

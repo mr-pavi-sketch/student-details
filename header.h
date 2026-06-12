@@ -15,5 +15,6 @@ void del(struct st **ptr);
 void show (struct st *ptr);
 void save (struct st *ptr);
 void Exit (struct st *ptr);
-void sort(struct st **ptr);
+void sort(struct st *ptr);
 void del_all(struct st **ptr);
+void rev(struct st *ptr);
